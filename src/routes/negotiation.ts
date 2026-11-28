@@ -13,6 +13,7 @@ interface AdviceInput {
 }
 
 export async function negotiationAdvice(request: Request, env: Env) {
+  if (!env.INTERNAL_API_KEY || request.headers.get("authorization") !== `Bearer ${env.INTERNAL_API_KEY}`) return error("Unauthorized.", 401);
   const input = await readJson<AdviceInput>(request);
   if (!input) return error("Send a valid JSON request body.");
   const strings = [input.origin, input.destination, input.equipmentType];
