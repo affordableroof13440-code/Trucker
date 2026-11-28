@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0812">
+  <title>Trucker AI — Freight Command</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">T</span><span>TRUCKER<span class="accent"> AI</span></span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <a class="nav active" href="#">▦ <span>Overview</span></a>
+    <a class="nav" href="#loads">⇄ <span>Load board</span></a>
+    <a class="nav" href="#fleet">▤ <span>My fleet</span></a>
+    <a class="nav" href="#negotiation">◉ <span>AI negotiation</span></a>
+    <a class="nav" href="#rentals">▣ <span>Box truck rentals</span></a>
+    <div class="sidebar-bottom"><span class="status-dot"></span> SYSTEM READY <small>Demo environment</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">FREIGHT OPERATIONS</div><h1>Command center</h1></div><div class="profile"><span class="avatar">T</span><span>TRUCKER ADMIN</span></div></header>
+    <section class="welcome"><div><div class="eyebrow purple">YOUR BUSINESS. IN MOTION.</div><h2>Move smarter. <span class="accent">Earn more.</span></h2><p>Find freight, compare real trip costs, and keep every decision in your hands.</p></div><div class="welcome-icon">T</div></section>
+    <section class="stats">
+      <article class="stat"><span>AVAILABLE LOADS</span><strong>—</strong><small>Connect an authorized load source</small></article>
+      <article class="stat"><span>ACTIVE TRUCKS</span><strong>0</strong><small>Add your fleet to get started</small></article>
+      <article class="stat"><span>OPEN APPROVALS</span><strong>0</strong><small>Driver approval required</small></article>
+      <article class="stat"><span>TRIP PROFIT</span><strong>—</strong><small>Calculate after real costs</small></article>
+    </section>
+    <section class="panel" id="loads"><div class="panel-head"><div><div class="eyebrow">FREIGHT INTELLIGENCE</div><h3>Load opportunities</h3></div><span class="pill">LIVE DATA NOT CONNECTED</span></div><div class="empty"><div class="empty-icon">⇄</div><strong>Your load board starts here</strong><p>Connect an authorized load-board API to view compatible freight.</p></div></section>
+    <section class="grid-two">
+      <article class="panel" id="negotiation"><div class="eyebrow">AI BROKER DESK</div><h3>Negotiation assistant</h3><p class="muted">Groq + Vapi integration will support broker conversations within your rate limits.</p><div class="notice">No load is accepted or booked without your explicit approval.</div></article>
+      <article class="panel" id="rentals"><div class="eyebrow">RENT-A-TRUCK</div><h3>Box truck opportunities</h3><p class="muted">Compare rental costs against compatible loads before committing.</p><div class="notice">Verify commercial-use permission, insurance, mileage, and rental terms.</div></article>
+    </section>
+    <footer>TRUCKER AI · MVP PREVIEW · SAMPLE DASHBOARD</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
